@@ -1,5 +1,7 @@
+// Change this to whatever name your app ends up with
 export const APP_NAME = 'Lost@RSU'
 
+// Must match the categories allowed in the database
 export const CATEGORIES = [
   { value: 'phone', label: 'Phone', icon: '📱' },
   { value: 'wallet', label: 'Wallet / Purse', icon: '👛' },
@@ -11,18 +13,35 @@ export const CATEGORIES = [
   { value: 'other', label: 'Other', icon: '📦' },
 ]
 
-// Suggestions shown when typing a location (edit to match your campus)
+// Suggestions shown when typing a location
 export const CAMPUS_LOCATIONS = [
-  'Main Library',
+  // Faculties
+  'Faculty of Agriculture',
+  'Faculty of Basic Medical Sciences',
+  'Faculty of Basic Clinical Sciences',
+  'Faculty of Clinical Sciences',
   'Faculty of Engineering',
-  'Faculty of Science',
-  'Faculty of Management Sciences',
+  'Faculty of Education',
+  'Faculty of Environmental Sciences',
   'Faculty of Law',
-  'Hostel',
-  'Lecture Theatre',
-  'Sports Complex',
-  'Chapel',
+  'Faculty of Science',
+  'Faculty of Administration and Management',
+  'Faculty of Communication and Media Studies',
+  'Faculty of Humanities',
+  'Faculty of Social Sciences',
+
+  // Gates and shuttle parks
   'Main Gate',
-  'Car Park',
-  'ICTC Centre',
+  'Main Gate Shuttle Park',
+  'Back Gate',
+  'Back Gate Shuttle Park',
+
+  // Common places on campus
+  'Main Library',
+  'ICT Centre',
+  'Cafeteria',
+  'Hostel',
+  'Shopping Complex',
+  'Catholic Church',
+  'Security Unit',
 ]
